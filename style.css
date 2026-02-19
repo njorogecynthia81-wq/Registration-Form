@@ -1,0 +1,78 @@
+*{
+    margin: 0%;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins'
+    sans-serif;
+    text-decoration: blue ;
+    list-style: none;
+}
+body {
+    
+    body {
+    font-family: 'Poppins', sans-serif; /* stylish modern font */
+}
+
+h1 {
+    font-family: 'Montserrat', sans-serif; /* optional different font for headings */
+    font-weight: 600;
+}
+
+label, input, select {
+    font-family: 'Poppins', sans-serif;
+}
+
+    background-image: url('background.jpg'); /* your background image */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    font-family: 'Montserrat', sans-serif;
+    color: ;
+    
+}
+
+.form-container {
+    background-color: rgba(80, 10, 112, 0.6);
+    padding: 20px;
+    border-radius: 10px;
+    width: 90%;       /* Use percentage instead of fixed px */
+    max-width: 400px; /* Maximum width on large screens */
+    margin: 50px auto;
+}
+
+input[type="text"],
+input[type="password"],
+select {
+    width: 17%;
+    padding: 8px;
+    margin: 8px 0;
+    border: 1px solid #0f0808;
+    border-radius: 5px;
+    transition: all 0.3s ease; /* smooth transition */
+}
+
+/* Hover effect: change border and glow only */
+input[type="text"]:hover,
+input[type="password"]:hover,
+select:hover {
+    border-color: #920e66;           /* green border */
+    box-shadow: 0 0 8px #290381;     /* glowing effect */
+    background-color: rgba(255, 255, 255, 0.1); /* subtle background change */
+}
+
+input[type="submit"] {
+    width: 16%;
+    padding: 10px;
+    background-color: #1e0ff7; 
+    color: rgb(255, 241, 241);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect: darker color + shadow only */
+input[type="submit"]:hover {
+    background-color: #b31154;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3); /* subtle shadow */
+}
